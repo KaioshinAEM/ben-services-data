@@ -15,7 +15,7 @@
   "zones": [
     {
       "id": 1,
-      "price": 1000,
+      "price": 1200,
       "tag": "t1",
       "title": "Centre-ville",
       "sub": "Zone 1",
