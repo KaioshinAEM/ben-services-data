@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "updated": "2026-12-06",
+  "company": {
+    "whatsapp": "242065040458",
+    "phoneDisplay": "+242 06 504 04 58",
+    "phoneTel": "+242065040458",
+    "hours": "du lundi au samedi, 8h – 18h",
+    "socials": {
+      "tiktok": "https://vm.tiktok.com/ZS9y1kNgct2xR-rh3Tk/",
+      "facebook": "https://www.facebook.com/share/19fQWpcfPe/",
+      "instagram": ""
+    }
+  },
+  "zones": [
+    {
+      "id": 1,
+      "price": 1000,
+      "tag": "t1",
+      "title": "Centre-ville",
+      "sub": "Zone 1",
+      "places": [
+        "Congo Pharmacie",
+        "Plateaux Ville",
+        "CCF",
+        "Trésor Public",
+        "La Coupole",
+        "La Gare",
+        "Hôpital Militaire",
+        "Nelson Mandela",
+        "Boulevard"
+      ]
+    },
+    {
+      "id": 2,
+      "price": 1000,
+      "tag": "t2",
+      "title": "Quartier central",
+      "sub": "Zone 2",
+      "places": [
+        "Moungali",
+        "Poto-Poto",
+        "Batignolles",
+        "OCH",
+        "CHU",
+        "Mpila Centre",
+        "Plateaux des 15 ans"
+      ]
+    },
+    {
+      "id": 3,
+      "price": 1500,
+      "tag": "t3",
+      "title": "Quartier périphérique",
+      "sub": "Zone 3",
+      "places": [
+        "Ouenzé",
+        "Talangaï",
+        "Texaco",
+        "Moukondo",
+        "Mikalou",
+        "Petit Chose",
+        "La Base",
+        "Mouhoumi",
+        "La Frontière",
+        "Diata",
+        "La Poudrière",
+        "Bacongo",
+        "Bifouiti",
+        "Makélékélé",
+        "La Glacière",
+        "La Dec Général"
+      ]
+    },
+    {
+      "id": 4,
+      "price": 2000,
+      "tag": "t4",
+      "title": "Quartier périphérique",
+      "sub": "Zone 4",
+      "places": [
+        "Pont du Djoué",
+        "Mafouta",
+        "Kinsoundi",
+        "Peka",
+        "Sadelmie",
+        "Cité de 17",
+        "Mfilou",
+        "OMS",
+        "Nkombo",
+        "Ngamakosso",
+        "Massengo",
+        "Barrage"
+      ]
+    },
+    {
+      "id": 5,
+      "price": 2500,
+      "tag": "t5",
+      "title": "Quartier périphérique",
+      "sub": "Zone 5",
+      "places": [
+        "Maninanga",
+        "Soprogi",
+        "Kintélé",
+        "Domaine",
+        "Makabandilou",
+        "Madibou",
+        "Académie",
+        "Djiri"
+      ]
+    }
+  ],
+  "zonesNote": "Tous les prix affichés dans la grille sont calculés sur la base d'un enlèvement au centre-ville (notre agence ou un lieu central défini). Si l'enlèvement du colis se fait depuis un point relais partenaire ou toute autre adresse hors centre-ville, un supplément kilométrique s'appliquera. Le tarif final vous sera communiqué lors de la confirmation de la commande.",
+  "gas": [
+    {
+      "size": "3 kg",
+      "price": 1600,
+      "active": true
+    },
+    {
+      "size": "4 kg",
+      "price": 2100,
+      "active": true
+    },
+    {
+      "size": "6 kg",
+      "price": 3100,
+      "active": true
+    },
+    {
+      "size": "10 kg",
+      "price": 5200,
+      "active": true
+    },
+    {
+      "size": "12,5 kg",
+      "price": 6400,
+      "active": true
+    },
+    {
+      "size": "15 kg",
+      "price": 7700,
+      "active": true
+    },
+    {
+      "size": "18 kg",
+      "price": 9300,
+      "active": true
+    },
+    {
+      "size": "20 kg",
+      "price": 10300,
+      "active": true
+    },
+    {
+      "size": "25 kg",
+      "price": 12800,
+      "active": true
+    },
+    {
+      "size": "32 kg",
+      "price": 16400,
+      "active": true
+    },
+    {
+      "size": "38 kg",
+      "price": 19500,
+      "active": true
+    },
+    {
+      "size": "50 kg",
+      "price": 25600,
+      "active": true
+    }
+  ],
+  "stores": [
+    {
+      "name": "Super U",
+      "tagline": "Supermarché",
+      "active": true
+    },
+    {
+      "name": "Franprix",
+      "tagline": "Sandwichs, pizzas, burgers, crêpes",
+      "active": true
+    },
+    {
+      "name": "Yes Club",
+      "tagline": "Restaurant, cuisine asiatique",
+      "active": true
+    },
+    {
+      "name": "Clucks",
+      "tagline": "Poulet, burgers, wraps",
+      "active": true
+    },
+    {
+      "name": "La Mandarine",
+      "tagline": "Pâtisserie",
+      "active": true
+    },
+    {
+      "name": "La Pointe",
+      "tagline": "Pizzas et manakish",
+      "active": true
+    },
+    {
+      "name": "Big Man",
+      "tagline": "Burgers",
+      "active": true
+    }
+  ]
+}
