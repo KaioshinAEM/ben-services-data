@@ -210,5 +210,20 @@
       "tagline": "Burgers",
       "active": true
     }
-  ]
+  ],
+  "marquee": [
+    "Super U",
+    "Franprix",
+    "Yes Club",
+    "Clucks",
+    "La Mandarine",
+    "La Pointe",
+    "Big Man",
+    "La Gourmandine",
+    "Bouteilles de gaz"
+  ],
+  "announcement": {
+    "active": false,
+    "text": ""
+  }
 }
