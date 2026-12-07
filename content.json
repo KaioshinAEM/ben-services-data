@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "company": {
     "whatsapp": "242065040458",
     "phoneDisplay": "+242 06 504 04 58",
@@ -135,7 +135,7 @@
     },
     {
       "size": "12,5 kg",
-      "price": 6400,
+      "price": 6500,
       "active": true
     },
     {
