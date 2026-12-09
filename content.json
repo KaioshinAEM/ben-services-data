@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "company": {
     "whatsapp": "242065040458",
     "phoneDisplay": "+242 06 504 04 58",
@@ -211,6 +211,36 @@
       "active": true
     }
   ],
+  "services": [
+    {
+      "title": "Courses",
+      "text": "Alimentation, épicerie, supermarché, pharmacie… Nous faisons vos achats ou récupérons votre commande.",
+      "photo": "superu",
+      "icon": "bag",
+      "active": true
+    },
+    {
+      "title": "Repas",
+      "text": "Livraison de repas depuis votre restaurant préféré, chaud et à l'heure.",
+      "photo": "colis",
+      "icon": "fork",
+      "active": true
+    },
+    {
+      "title": "Courrier et colis",
+      "text": "Documents, courriers, colis : déposés rapidement à la bonne adresse.",
+      "photo": "motos2",
+      "icon": "mail",
+      "active": true
+    },
+    {
+      "title": "Entreprises et particuliers",
+      "text": "Un service de livraison pour votre activité, ou pour vos besoins du quotidien.",
+      "photo": "equipe",
+      "icon": "shop",
+      "active": true
+    }
+  ],
   "marquee": [
     "Super U",
     "Franprix",
@@ -220,7 +250,8 @@
     "La Pointe",
     "Big Man",
     "La Gourmandine",
-    "Bouteilles de gaz"
+    "Bouteilles de gaz",
+    "Marché à domicile"
   ],
   "announcement": {
     "active": false,
